@@ -62,3 +62,7 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribut
 
 ## Support
 - Join discussions: [Discord](https://discord.gg/BrjZgNrmR6)
+
+## Domscribe QA demo
+
+The demo checks that a PostgreSQL enum and its value survive a reload without a manual save. This branch changes only this note and serves as the healthy control.
