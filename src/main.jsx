@@ -10,6 +10,6 @@ const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <LocaleProvider locale={en_US}>
     <App />
-    <Analytics />
+    {import.meta.env.MODE !== "qa" && <Analytics />}
   </LocaleProvider>,
 );
